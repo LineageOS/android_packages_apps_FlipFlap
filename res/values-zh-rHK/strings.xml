@@ -18,13 +18,19 @@
 
 -->
 <resources>
+    <string name="app_name">FlipFlap</string>
     <string name="notification_title">已偵測到 Smart Cover</string>
     <string name="alarm_label">鬧鐘</string>
+    <string name="abbrev_wday_month_day_no_year">EEE, MMMM d</string>
     <string name="answer_call">接聽</string>
     <string name="ignore_call">忽略</string>
+    <string name="end_call">結束通話</string>
     <string name="category_behaviour">行為</string>
     <string name="category_design">設計</string>
+    <string name="switch_charging_status_title">顯示充電狀態</string>
+    <string name="switch_charging_status_summary">根據目前電池電量改變顏色</string>
     <string name="category_timeouts">逾時</string>
+    <string name="timeout_plugged_title">充電時</string>
     <string name="timeout_summary">合上保護套後，顯示保護套應用程式 %s 秒</string>
     <string name="timeout_summary_immediately">合上保護套時關閉螢幕</string>
     <string name="timeout_entry_immediately">立即</string>
